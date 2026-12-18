@@ -30,7 +30,7 @@ h1{
     font-weight:400;
     line-height:1.02
 }
-h1 .azul{
+h1 .rojo{
     color:var(--accent)
 }
 .sub{
@@ -53,7 +53,9 @@ h1 .azul{
 .columnas{
     display:grid;
     grid-template-columns:1fr 1fr;
-    gap:14px
+    gap:14px;
+    border-bottom:1px solid var(--rule);
+    padding-bottom:14px;
 }
 .tarjeta{
     border:1px solid var(--rule);
@@ -77,6 +79,13 @@ h1 .azul{
     line-height:1.65;
     white-space:pre-line
 }
+.tarjeta .portada{
+    width:100%;
+    aspect-ratio:1;
+    object-fit:cover;
+    border-radius:10px;
+    display:block
+}
 .tarjeta .leer{
     display:block;
     margin-top:12px;
@@ -87,16 +96,19 @@ h1 .azul{
     text-transform:uppercase;
     color:var(--accent)
 }
+.bb{
+    border-bottom: 0px solid var(--rule) !important;
+}
 a.fila{
     display:flex;
     justify-content:space-between;
     align-items:baseline;
     gap:16px;
     padding:16px 6px;
-    border-bottom:1px solid var(--rule);
     color:inherit;
     text-decoration:none;
-    font-size:1.35rem
+    font-size:1.35rem;
+    border-bottom:1px solid var(--rule)
 }
 a.fila:first-of-type{
     border-top:1px solid var(--rule)
